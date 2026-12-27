@@ -15,7 +15,7 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <h3>Giftery Frontend</h3>
+      <h3>Giftery Art</h3>
       <a href="https://github.com/A26-CS059-GifteryArt/giftery-frontend"><img src="https://opengraph.githubassets.com/e719ec7929e882bd0dcc3f687925254f316af56fe641305531dacba0c5cf7d95/A26-CS059-GifteryArt/giftery-frontend" width="100%" alt="A26-CS059-GifteryArt/giftery-frontend repository preview" /></a>
       <br /><code>JavaScript</code>
     </td>
