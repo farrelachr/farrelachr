@@ -24,8 +24,8 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <h3>Project RPL 2026</h3>
-      <a href="https://github.com/Syaamil29/Project-RPL-2026"><img src="https://opengraph.githubassets.com/ffa35bbeb535837e4c49ed5e4bc5a9153607fde3f5a1998b2e93d0ff5257f06f/Syaamil29/Project-RPL-2026" width="100%" alt="Syaamil29/Project-RPL-2026 repository preview" /></a>
+      <h3>Sistem Informasi ATP IPB</h3>
+      <a href="https://github.com/Syaamil29/Project-RPL-2026"><img src="assets/atp-ipb.png" width="100%" alt="Sistem Informasi ATP IPB" /></a>
       <br /><code>TypeScript</code>
     </td>
     <td width="50%" align="center" valign="top">
