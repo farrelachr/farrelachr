@@ -1,10 +1,5 @@
 <div align="center">
-  <img src="binary_matrix.gif" width="100%" alt="binary" />
-
-  <br />
-  <br />
-
-  <h3>Tech Stack</h3>
+  <img src="assets/profile-banner.gif" width="100%" alt="Tech Stack and Projects" />
 
   <p align="center">
     <a href="https://deepmind.google/technologies/antigravity" target="_blank">
@@ -14,12 +9,8 @@
     <a href="https://cursor.com" target="_blank">
       <img src="https://img.shields.io/badge/Cursor-0D1117?style=for-the-badge&logo=cursor&logoColor=FFFFFF&labelColor=161B22" alt="Cursor" />
     </a>
-    &nbsp;
-    </a>
   </p>
 </div>
-
-<h2 align="center">🎮 <code>PROJECTS</code></h2>
 
 <table>
   <tr>
