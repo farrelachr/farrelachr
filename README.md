@@ -1,4 +1,4 @@
-<img src="assets/projects-pixel.gif" width="100%" alt="Projects" />
+<img src="assets/projects-type.gif" width="100%" alt="Projects" />
 
 <table>
   <tr>
