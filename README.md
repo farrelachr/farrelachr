@@ -1,16 +1,4 @@
-<div align="center">
-  <img src="assets/profile-banner.gif" width="100%" alt="Tech Stack and Projects" />
-
-  <p align="center">
-    <a href="https://deepmind.google/technologies/antigravity" target="_blank">
-      <img src="https://img.shields.io/badge/Antigravity-0D1117?style=for-the-badge&logo=googlegemini&logoColor=4E88FF&labelColor=161B22" alt="Antigravity" />
-    </a>
-    &nbsp;
-    <a href="https://cursor.com" target="_blank">
-      <img src="https://img.shields.io/badge/Cursor-0D1117?style=for-the-badge&logo=cursor&logoColor=FFFFFF&labelColor=161B22" alt="Cursor" />
-    </a>
-  </p>
-</div>
+<img src="assets/projects.gif" width="100%" alt="Projects" />
 
 <table>
   <tr>
