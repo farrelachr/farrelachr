@@ -4,7 +4,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3>Sistem Informasi ATP IPB</h3>
-      <a href="https://github.com/Syaamil29/Project-RPL-2026"><img src="assets/atp-ipb.png" width="100%" alt="Sistem Informasi ATP IPB" /></a>
+      <a href="https://github.com/farrelachr/sistem-informasi-atp"><img src="assets/sistem-informasi-atp.png" width="100%" alt="Sistem Informasi ATP IPB" /></a>
       <br /><code>TypeScript</code>
     </td>
     <td width="50%" align="center" valign="top">
